@@ -1,0 +1,20 @@
+{
+  "name": "snakeviz",
+  "package": "snakeviz",
+  "version": "1.0.0",
+  "title": "مكتبة snakeviz — مكتبة snakeviz للغة APL للغة APL",
+  "description": "مكتبة snakeviz للغة APL. كلمات عربية للغة APL تلف حزمة snakeviz.",
+  "entry": "snakeviz_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "snakeviz"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "snakeviz"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-snakeviz"
+}
