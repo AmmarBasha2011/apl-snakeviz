@@ -3,7 +3,7 @@
  "package": "snakeviz",
  "version": "1.0.0",
  "title": "مكتبة snakeviz للغة APL",
- "description": "مكتبة snakeviz للغة APL. كلمات عربية للغة APL تلف حزمة snakeviz.",
+ "description": "عرض نتائج تحليل أداء بايثون في المتصفح بأسماء عربية: الإحصاءات والرسوم.",
  "entry": "snakeviz_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
